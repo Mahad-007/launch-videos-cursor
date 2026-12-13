@@ -1,0 +1,11 @@
+{
+  "name": "launch-videos",
+  "version": "1.0.0",
+  "description": "Direct a launch video for your software product: a script and storyboard in chat, and a full launch film brief written from its website in about 15 seconds (story, music, direction, timed shot plan, sound plan, build rules) that Cursor's agent can then build.",
+  "author": { "name": "Launch Videos", "email": "films@launchvideos.app" },
+  "homepage": "https://launchvideos.app",
+  "repository": "https://github.com/Mahad-007/launch-videos-cursor",
+  "license": "MIT",
+  "keywords": ["launch video", "product video", "promo video", "video script", "storyboard", "shot list", "video brief", "product hunt", "feature announcement", "saas", "motion graphics", "marketing", "mcp"],
+  "logo": "assets/logo.png"
+}
