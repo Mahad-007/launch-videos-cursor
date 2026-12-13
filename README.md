@@ -15,6 +15,8 @@ a timed shot plan with the exact words on screen, a sound plan, a pilot passage 
 for a coding agent, and a prompt per shot for AI video tools. The agent saves it as `launch-brief.md` and can build the
 film from it right in your project. No account, no API key.
 
+**Install:** [Grok Build Directory listing](https://grok-build.directory/plugins/launch-videos) (Add to Grok Build), or see "Use the server without the plugin" below.
+
 ## What you get
 
 - **MCP server** `launch-videos` at `https://launchvideos.app/mcp/cursor` (streamable HTTP, no authentication).
